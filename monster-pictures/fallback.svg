@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sem ilustração cadastrada">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#243140"/>
+      <stop offset="100%" stop-color="#131b24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#3b4f66" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#131b24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <rect x="28" y="28" width="456" height="456" rx="18" fill="none" stroke="#485a6e" stroke-width="3" stroke-dasharray="10 6" opacity="0.65"/>
+  <rect x="44" y="44" width="424" height="424" rx="12" fill="none" stroke="#c89f65" stroke-width="2" opacity="0.45"/>
+  <!-- Brasão losango de fundo -->
+  <polygon points="256,88 408,256 256,424 104,256" fill="#1a2430" stroke="#627890" stroke-width="3" opacity="0.85"/>
+  <polygon points="256,108 388,256 256,404 124,256" fill="none" stroke="#c89f65" stroke-width="1.5" opacity="0.5"/>
+  <!-- Silhueta estilizada de criatura dracônica / bestiário -->
+  <path fill="#9fb3c8" opacity="0.85" d="M256 140c-22 0-40 12-50 30l-16-14c-4 18 0 33 10 44-16 10-29 27-35 48l-46-26c6 30 20 52 43 66-12 6-24 8-36 7 15 20 36 31 62 32 5 23 22 41 46 47v22h44v-22c24-6 41-24 46-47 26-1 47-12 62-32-12 1-24-1-36-7 23-14 37-36 43-66l-46 26c-6-21-19-38-35-48 10-11 14-26 10-44l-16 14c-10-18-28-30-50-30zm-24 72c9 0 16 7 16 16s-7 16-16 16-16-7-16-16 7-16 16-16zm48 0c9 0 16 7 16 16s-7 16-16 16-16-7-16-16 7-16 16-16zm-24 44l18 24h-36l18-24z"/>
+  <!-- Detalhes de cantoneiras -->
+  <circle cx="256" cy="88" r="6" fill="#c89f65" opacity="0.75"/>
+  <circle cx="256" cy="424" r="6" fill="#c89f65" opacity="0.75"/>
+  <circle cx="104" cy="256" r="6" fill="#c89f65" opacity="0.75"/>
+  <circle cx="408" cy="256" r="6" fill="#c89f65" opacity="0.75"/>
+</svg>

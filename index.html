@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestiário Selvagem</title>
+  <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho-interno">
+      <div>
+        <h1>Bestiário Selvagem</h1>
+        <p class="subtitulo">Savage Worlds Edição Aventura</p>
+      </div>
+      <nav class="navegacao-topo" aria-label="Seções do bestiário">
+        <button id="aba-monstros" class="botao-aba" type="button" aria-current="page">Monstros</button>
+        <button id="aba-habilidades" class="botao-aba" type="button">Habilidades</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="conteudo">
+    <section
+      id="tela-consulta-monstros"
+      class="cartao"
+      aria-labelledby="titulo-consulta-monstros"
+      data-visao-mobile="lista"
+    >
+      <div class="cabecalho-consulta">
+        <h2 id="titulo-consulta-monstros">Consultar monstros</h2>
+      </div>
+
+      <form id="filtros-monstros" class="barra-filtros" autocomplete="off">
+        <div class="campo campo-busca-principal">
+          <label for="busca-monstros">Buscar pelo nome</label>
+          <input id="busca-monstros" type="search" placeholder="Ex.: Dragão, Goblin, Orc...">
+        </div>
+
+        <details id="painel-filtros" class="painel-filtros" open>
+          <summary id="resumo-filtros" class="resumo-filtros">Filtros</summary>
+          <div class="campos-em-linha grade-filtros">
+            <div class="campo">
+              <label for="filtro-habilidade">Habilidade</label>
+              <select id="filtro-habilidade">
+                <option value="">Todas</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="filtro-grupo">Grupo</label>
+              <select id="filtro-grupo">
+                <option value="">Todos</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="filtro-carta">Carta Selvagem</label>
+              <select id="filtro-carta">
+                <option value="">Todos</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="campo campo-botao">
+              <button id="limpar-filtros" class="botao botao-secundario botao-bloco" type="button">Limpar</button>
+            </div>
+          </div>
+        </details>
+      </form>
+
+      <div class="consulta">
+        <div class="coluna-lista">
+          <p id="mensagem-lista-monstros" class="mensagem mensagem-neutra" role="status"></p>
+          <ul id="lista-monstros" class="lista" aria-labelledby="titulo-consulta-monstros"></ul>
+        </div>
+
+        <div class="coluna-detalhe">
+          <button id="voltar-lista-monstros" class="botao botao-secundario botao-voltar-mobile" type="button">
+            ← Voltar para a lista
+          </button>
+          <p id="placeholder-monstro" class="aviso-selecao">
+            Selecione um monstro na lista para visualizar a ficha completa.
+          </p>
+          <article id="monstro-aberto" hidden>
+            <div id="ficha-monstro"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="tela-consulta-habilidades"
+      class="cartao"
+      aria-labelledby="titulo-consulta-habilidades"
+      data-visao-mobile="lista"
+      hidden
+    >
+      <div class="cabecalho-consulta">
+        <h2 id="titulo-consulta-habilidades">Consultar habilidades especiais</h2>
+      </div>
+
+      <div class="barra-filtros">
+        <div class="campo campo-busca-principal">
+          <label for="busca-habilidades">Buscar pelo nome</label>
+          <input id="busca-habilidades" type="search" autocomplete="off" placeholder="Ex.: Armadura, Voo, Medo...">
+        </div>
+      </div>
+
+      <div class="consulta">
+        <div class="coluna-lista">
+          <p id="mensagem-lista-habilidades" class="mensagem mensagem-neutra" role="status"></p>
+          <ul id="lista-habilidades" class="lista" aria-labelledby="titulo-consulta-habilidades"></ul>
+        </div>
+
+        <div class="coluna-detalhe">
+          <button id="voltar-lista-habilidades" class="botao botao-secundario botao-voltar-mobile" type="button">
+            ← Voltar para a lista
+          </button>
+          <p id="placeholder-habilidade" class="aviso-selecao">
+            Selecione uma habilidade na lista para consultar a regra geral.
+          </p>
+          <article id="habilidade-aberta" class="painel-habilidade" aria-live="polite" hidden>
+            <h3 id="nome-habilidade-aberta" class="nome-habilidade"></h3>
+            <div id="regra-habilidade-aberta" class="texto-regra"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="visor-imagem" class="visor-imagem" aria-label="Visualização ampliada da imagem">
+    <div class="visor-topo">
+      <p id="legenda-visor-imagem" class="legenda-visor"></p>
+      <button id="fechar-visor-imagem" class="botao botao-visor" type="button">Fechar ✕</button>
+    </div>
+    <div class="visor-corpo">
+      <img id="imagem-ampliada" alt="">
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/index.js"></script>
+</body>
+</html>
